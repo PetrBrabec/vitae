@@ -1,0 +1,23 @@
+/* .tiptap {
+  border: 0;
+  
+  > div {
+    padding: 0 !important;
+    border: 0;
+  }
+} */
+
+.tiptap_content { 
+  ul {
+    padding-inline-start: calc(1rem* var(--mantine-scale)) !important;
+  }
+
+  li {
+    margin-bottom: 0 !important;
+  }
+
+  /* > div > div {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  } */
+}

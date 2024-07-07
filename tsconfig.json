@@ -1,0 +1,33 @@
+{
+	"compilerOptions": {
+		"noEmit": true,
+		"target": "ES2022",
+		"lib": [
+			"ES2022",
+			"DOM"
+		],
+		"jsx": "react-jsx",
+		"module": "ESNext",
+		"moduleResolution": "Bundler",
+		"esModuleInterop": true,
+		"isolatedModules": true,
+		"strict": true,
+		"paths": {
+			"~/*": [
+				"./src/*"
+			]
+		}
+	},
+	"include": [
+		"./src/**/*"
+	],
+	"files": [
+		"styles.d.ts",
+    "./src/pages/HomePage.tsx",
+    "src/components/vita/VitaVerticals/VitaVerticals.tsx",
+    "./src/pages/HomePage.1.tsx",
+    "src/components/vita/InteractiveVita/InteractiveVita.tsx",
+    "./src/pages/VitaSectionMachineName.tsx",
+		"src/components/vita/VitaSection/VitaSection.tsx"
+	],
+}

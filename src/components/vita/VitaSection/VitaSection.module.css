@@ -1,0 +1,9 @@
+.markdown_render { 
+  ul {
+    padding-inline-start: calc(1rem* var(--mantine-scale)) !important;
+  }
+
+  li {
+    margin-bottom: 0 !important;
+  }
+}
