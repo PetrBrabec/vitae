@@ -40,7 +40,7 @@ export type VitaItem = z.infer<typeof VitaItemSchema>;
 export const VitaItemSchema = z.discriminatedUnion('type', [
   VitaItemBaseSchema.extend({
     type: z.enum(['professional', 'course', 'activity', 'other']),
-    data: z.record(z.any()).optional() // JSON field for type-specific data
+    data: z.record(z.string(), z.any()).optional() // JSON field for type-specific data
   }),
   VitaItemBaseSchema.extend({
     type: z.literal('project'),

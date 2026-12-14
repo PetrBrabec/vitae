@@ -14,7 +14,7 @@ import {
 } from '@mantine/core';
 import { useDisclosure } from '@mantine/hooks';
 import { useForm } from '@mantine/form';
-import { zodResolver } from 'mantine-form-zod-resolver';
+import { zod4Resolver } from 'mantine-form-zod-resolver';
 import {
 	IconChevronDown,
 	IconDeviceFloppy,
@@ -146,7 +146,7 @@ export const PersonalInformationForm: React.FC = () => {
 			contacts: [],
 			title: vita.title,
 		},
-		validate: zodResolver(
+		validate: zod4Resolver(
 			VitaPersonalInformationSchema.extend({
 				title: VitaSchema.shape.title,
 			}),
